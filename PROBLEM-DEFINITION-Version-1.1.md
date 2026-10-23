@@ -1,7 +1,7 @@
 
 
 Design a portable and affordable vegetable cutting machine that reduces manual effort, saves time, and provides uniform cuts while ensuring safety and easy cleaning.
-*write this before writing 3.4*
+
 
 
 ### 3.4 Identifying Constraints
