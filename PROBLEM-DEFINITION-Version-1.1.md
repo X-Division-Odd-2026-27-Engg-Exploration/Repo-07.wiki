@@ -4,7 +4,7 @@ Design a portable and affordable vegetable cutting machine that reduces manual e
 *write this before writing 3.4*
 
 
-### 1.4 Identifying Constraints
+### 3.4 Identifying Constraints
 |S.l No.|Constraint|
 |-------|----------|
 |1|The machine should weigh less than 2 kg.|
